@@ -1,0 +1,119 @@
+DCIT 201 ASSIGNMENT 1 - SUBMISSION INSTRUCTIONS
+===============================================
+
+BEFORE SUBMITTING, YOU MUST:
+----------------------------
+
+1. UPDATE THE README.md FILE:
+   - Replace [Your Full Name] with your actual name
+   - Replace [Your Student ID] with your actual student ID
+   - Replace [yourusername] in the GitHub URL with your GitHub username
+   - Update the AI Tool Usage Statement if needed
+
+2. UPDATE ALL JAVA FILES:
+   Each Java file has a header comment that needs updating:
+   
+   // Name: [Your Name]
+   // Student ID: [Your Student ID]
+   
+   Replace these placeholders with your actual information in ALL 21 Java files:
+   
+   q1-encapsulation/
+     - MoMoWallet.java
+     - WalletTest.java
+   
+   q2-inheritance/
+     - Vehicle.java
+     - Trotro.java
+     - Taxi.java
+     - IntercityBus.java
+     - VipBus.java
+     - VehicleTest.java
+   
+   q3-polymorphism/
+     - Employee.java
+     - HourlyEmployee.java
+     - CommissionEmployee.java
+     - Intern.java
+     - Payroll.java
+     - PayrollTest.java
+   
+   q4-abstraction/
+     - Notification.java
+     - Schedulable.java
+     - SmsNotification.java
+     - EmailNotification.java
+     - PushNotification.java
+     - NotificationService.java
+     - NotificationTest.java
+
+3. CREATE YOUR GITHUB REPOSITORY:
+   - Go to https://github.com
+   - Click "New repository"
+   - Name it: dcit201-assignment1-java-<YOUR_STUDENT_ID>
+     (replace <YOUR_STUDENT_ID> with your actual ID)
+   - Make sure it is set to PUBLIC
+   - Do NOT initialize with README (we already have one)
+   - Click "Create repository"
+
+4. PUSH YOUR CODE TO GITHUB:
+   From this directory, run:
+   
+   git remote add origin https://github.com/<YOUR_USERNAME>/dcit201-assignment1-java-<YOUR_STUDENT_ID>.git
+   git branch -M main
+   git push -u origin main
+
+5. VERIFY YOUR REPOSITORY IS PUBLIC:
+   - Open a private/incognito browser window
+   - Go to your repository URL
+   - Make sure you can see all files without logging in
+   - If you get a 404 error, the repo is private - change it to public in settings
+
+6. DOWNLOAD THE ZIP FILE:
+   - On your GitHub repository page, click the green "Code" button
+   - Click "Download ZIP"
+   - Extract the ZIP and verify it contains:
+     * README.md
+     * .gitignore
+     * All four question folders with Java files
+
+7. SUBMIT ON SAKAI:
+   - Upload the ZIP file to Sakai before the deadline
+   - Double-check the upload was successful
+
+TESTING CHECKLIST:
+-----------------
+Before submission, verify each program runs:
+
+□ Question 1: cd q1-encapsulation && javac *.java && java WalletTest
+□ Question 2: cd q2-inheritance && javac *.java && java VehicleTest
+□ Question 3: cd q3-polymorphism && javac *.java && java PayrollTest
+□ Question 4: cd q4-abstraction && javac *.java && java NotificationTest
+
+All programs should run without errors.
+
+GITHUB COMMITS:
+--------------
+The repository already has 5 commits:
+1. Initial commit: Add .gitignore and README
+2. Q1: Add deposit, withdraw, transfer and PIN validation
+3. Q2: Implement vehicle hierarchy with fare calculation
+4. Q3: Create payroll system with polymorphic behavior
+5. Q4: Implement notification service with abstraction
+
+After updating your name and student ID in all files, create one more commit:
+  git add .
+  git commit -m "Update student information in all files"
+  git push
+
+FINAL CHECK:
+-----------
+□ All Java files have your name and student ID
+□ README.md has your complete information
+□ Repository is public on GitHub
+□ Repository has at least 5 commits
+□ All programs compile and run successfully
+□ ZIP file downloaded and verified
+□ ZIP file submitted on Sakai
+
+Good luck with your submission!
